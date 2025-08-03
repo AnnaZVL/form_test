@@ -1,0 +1,52 @@
+@use "_variables" as *;
+
+* {
+    box-sizing: border-box; 
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  align-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #DFDEE3;
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.btn {
+    border-radius: 12px;
+    border: 1px solid transparent;
+    padding: 14px 16px;
+    font-size: 1em;
+    font-weight: 500;
+    font-family: inherit;
+    color: $color_white;
+    background-color: $color_black;
+    min-width: 228px;
+    width: 100%;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out, color 0.3s ease-in-out;
+
+    &:hover {
+      background-color: $color_light;
+      color: $color_black;
+    }
+
+    &.light {
+      background-color: $color_light;
+      color: $color_black;
+
+      &:hover {
+        background-color: $color_black; 
+        color: $color_white;
+      }
+    }
+}
